@@ -43,6 +43,7 @@ sources:
   ar0822-rpi-dkms: { repo: Kurokesu/ar0822-rpi-driver, tarball: single }
   imx477-rpi-dkms: { repo: Kurokesu/imx477-rpi-driver, tarball: single }
   imx585-rpi-dkms: { repo: Kurokesu/imx585-rpi-driver, tarball: single }
+  imx900-rpi-dkms: { repo: Kurokesu/imx900-rpi-driver, tarball: single }
   imx908-rpi-dkms: { repo: Kurokesu/imx908-rpi-driver, tarball: single, suites: [trixie] }
   os08e10-rpi-dkms: { repo: Kurokesu/os08e10-rpi-driver, tarball: single }
 
@@ -85,6 +86,7 @@ releases:
   - { source: imx585-rpi-dkms, tag: v0.2.1,                   version: "0.2.1-1" }
   - { source: imx585-rpi-dkms, tag: v0.3.1,                   version: "0.3.1-1" }
   - { source: imx585-rpi-dkms, tag: v0.3.2,                   version: "0.3.2-1" }
+  - { source: imx900-rpi-dkms, tag: v0.1.0,                   version: "0.1.0-1" }
   - { source: imx908-rpi-dkms, tag: v0.2.0,                   version: "0.2.0-1" }
   - { source: os08e10-rpi-dkms, tag: v0.1.0,                  version: "0.1.0-1" }
   - { source: os08e10-rpi-dkms, tag: v0.1.1,                  version: "0.1.1-1" }
